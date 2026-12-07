@@ -1,0 +1,962 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Generated from the Bimbo Canada price list ("New Raja Pick Up Price list.xlsx"):
+         70 products. Loaded once on first install; later price lists go through
+         Dempster's > Configuration > Import Price List. -->
+    <record id="product_967671" model="product.template">
+        <field name="name">Dempster's Protein Everything Bagel</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">967671</field>
+        <field name="dempsters_name_fr">Dempster's Bagel protéiné tout garni</field>
+        <field name="dempsters_category">BAGELS</field>
+        <field name="dempsters_pack_size">5</field>
+        <field name="dempsters_weight">450g</field>
+        <field name="dempsters_tray_count">12</field>
+        <field name="dempsters_unit_cost">2.75</field>
+    </record>
+    <record id="product_118130" model="product.template">
+        <field name="name">Dempster's Whole Grains WW Bagel</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">118130</field>
+        <field name="dempsters_name_fr">Dempster's Bagel de blé entier multigrains</field>
+        <field name="dempsters_category">BAGELS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">450g</field>
+        <field name="dempsters_tray_count">12</field>
+        <field name="dempsters_unit_cost">2.0</field>
+    </record>
+    <record id="product_118128" model="product.template">
+        <field name="name">Dempster's Sesame Bagel</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">118128</field>
+        <field name="dempsters_name_fr">Dempster's Bagel au sésame</field>
+        <field name="dempsters_category">BAGELS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">450g</field>
+        <field name="dempsters_tray_count">12</field>
+        <field name="dempsters_unit_cost">2.0</field>
+    </record>
+    <record id="product_118131" model="product.template">
+        <field name="name">Dempster's Wholegrains 12 Grain Bagel</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">118131</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">150</field>
+        <field name="dempsters_name_fr">Dempster's Bagel multigrains 12 grains</field>
+        <field name="dempsters_category">BAGELS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">510g</field>
+        <field name="dempsters_tray_count">12</field>
+        <field name="dempsters_unit_cost">2.0</field>
+    </record>
+    <record id="product_118126" model="product.template">
+        <field name="name">Dempster's Everything Bagel</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">118126</field>
+        <field name="dempsters_name_fr">Dempster's Bagel tout garni</field>
+        <field name="dempsters_category">BAGELS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">450g</field>
+        <field name="dempsters_tray_count">12</field>
+        <field name="dempsters_unit_cost">2.0</field>
+        <field name="dempsters_order_description">DEMPSTERS BAGELS EVTH 6PK</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">11</field>
+    </record>
+    <record id="product_118129" model="product.template">
+        <field name="name">Dempster's Cinnamon Raisin Bagel</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">118129</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">140</field>
+        <field name="dempsters_name_fr">Dempster's Bagel cannelle et raisins</field>
+        <field name="dempsters_category">BAGELS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">450g</field>
+        <field name="dempsters_tray_count">12</field>
+        <field name="dempsters_unit_cost">2.0</field>
+    </record>
+    <record id="product_950655" model="product.template">
+        <field name="name">Dempster's Signature Blueberry Bagels</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">950655</field>
+        <field name="dempsters_name_fr">Dempster's Bagels signature aux bleuets</field>
+        <field name="dempsters_category">BAGELS</field>
+        <field name="dempsters_pack_size">5</field>
+        <field name="dempsters_weight">450g</field>
+        <field name="dempsters_tray_count">12</field>
+        <field name="dempsters_unit_cost">2.75</field>
+    </record>
+    <record id="product_950658" model="product.template">
+        <field name="name">Dempster's Signature Sourdough Bagels</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">950658</field>
+        <field name="dempsters_name_fr">Dempster's Bagels signature au levain</field>
+        <field name="dempsters_category">BAGELS</field>
+        <field name="dempsters_pack_size">5</field>
+        <field name="dempsters_weight">450g</field>
+        <field name="dempsters_tray_count">12</field>
+        <field name="dempsters_unit_cost">2.75</field>
+    </record>
+    <record id="product_121958" model="product.template">
+        <field name="name">Dempster's Plain English Muffins</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121958</field>
+        <field name="dempsters_name_fr">Dempster's Muffins anglais nature</field>
+        <field name="dempsters_category">ENGLISH MUFFINS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">340g</field>
+        <field name="dempsters_tray_count">18</field>
+        <field name="dempsters_unit_cost">1.75</field>
+    </record>
+    <record id="product_121996" model="product.template">
+        <field name="name">Dempster's 100% WW English Muffins</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121996</field>
+        <field name="dempsters_name_fr">Dempster's Muffins anglais 100 % blé entier</field>
+        <field name="dempsters_category">ENGLISH MUFFINS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">340g</field>
+        <field name="dempsters_tray_count">18</field>
+        <field name="dempsters_unit_cost">1.75</field>
+    </record>
+    <record id="product_921191" model="product.template">
+        <field name="name">Dempster's Raisin Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">921191</field>
+        <field name="dempsters_name_fr">Dempster's Pain aux raisins</field>
+        <field name="dempsters_category">RAISIN BREADS</field>
+        <field name="dempsters_pack_size">12+2</field>
+        <field name="dempsters_weight">600g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">3.48</field>
+    </record>
+    <record id="product_122452" model="product.template">
+        <field name="name">Sunmaid Raisin Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122452</field>
+        <field name="dempsters_name_fr">Sunmaid Pain aux raisins</field>
+        <field name="dempsters_category">RAISIN BREADS</field>
+        <field name="dempsters_pack_size">12+2</field>
+        <field name="dempsters_weight">450g</field>
+        <field name="dempsters_tray_count">15</field>
+        <field name="dempsters_unit_cost">2.99</field>
+    </record>
+    <record id="product_121974" model="product.template">
+        <field name="name">Dempster's White Round Top Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121974</field>
+        <field name="dempsters_name_fr">Dempster's Pain blanc à dessus arrondi</field>
+        <field name="dempsters_category">WHITE SLICED BREADS</field>
+        <field name="dempsters_pack_size">17+2</field>
+        <field name="dempsters_weight">675g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">1.8</field>
+        <field name="dempsters_order_description">DEMPSTERS BREAD WH 675G</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">2</field>
+    </record>
+    <record id="product_920944" model="product.template">
+        <field name="name">Dempster's White Thin Sliced Sandwich Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">920944</field>
+        <field name="dempsters_name_fr">Dempster's Pain à sandwich blanc tranché mince</field>
+        <field name="dempsters_category">WHITE SLICED BREADS</field>
+        <field name="dempsters_pack_size">22+2</field>
+        <field name="dempsters_weight">675g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">1.8</field>
+        <field name="dempsters_order_description">DEMP THN SANDWCH WH 675G</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">10</field>
+    </record>
+    <record id="product_920946" model="product.template">
+        <field name="name">Dempster's White Thick Siced Sandwich Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">920946</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">130</field>
+        <field name="dempsters_name_fr">Dempster's Pain à sandwich blanc tranché épais</field>
+        <field name="dempsters_category">WHITE SLICED BREADS</field>
+        <field name="dempsters_pack_size">14+2</field>
+        <field name="dempsters_weight">675g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">1.8</field>
+    </record>
+    <record id="product_129460" model="product.template">
+        <field name="name">Villaggio Artesano Bread White</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">129460</field>
+        <field name="dempsters_name_fr">Villaggio Pain blanc Artesano</field>
+        <field name="dempsters_category">WHITE SLICED BREADS</field>
+        <field name="dempsters_pack_size">17+2</field>
+        <field name="dempsters_weight">600g</field>
+        <field name="dempsters_tray_count">7</field>
+        <field name="dempsters_unit_cost">2.0</field>
+    </record>
+    <record id="product_122567" model="product.template">
+        <field name="name">Villaggio Bread White with Sesame</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122567</field>
+        <field name="dempsters_name_fr">Villaggio Pain au sésame</field>
+        <field name="dempsters_category">WHITE SLICED BREADS</field>
+        <field name="dempsters_pack_size">17+2</field>
+        <field name="dempsters_weight">675g</field>
+        <field name="dempsters_tray_count">7</field>
+        <field name="dempsters_unit_cost">2.0</field>
+    </record>
+    <record id="product_122568" model="product.template">
+        <field name="name">Villaggio Italian Style White Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122568</field>
+        <field name="dempsters_name_fr">Villaggio Pain blanc</field>
+        <field name="dempsters_category">WHITE SLICED BREADS</field>
+        <field name="dempsters_pack_size">17+2</field>
+        <field name="dempsters_weight">675g</field>
+        <field name="dempsters_tray_count">7</field>
+        <field name="dempsters_unit_cost">2.06</field>
+        <field name="dempsters_order_description">VILLAGGIO BREAD WH 675G</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">8</field>
+    </record>
+    <record id="product_121899" model="product.template">
+        <field name="name">Dempster's 100% WW Bread Round Top</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121899</field>
+        <field name="dempsters_name_fr">Dempster's Pain 100 % blé entier</field>
+        <field name="dempsters_category">WHEAT SLICED BREADS</field>
+        <field name="dempsters_pack_size">20+2</field>
+        <field name="dempsters_weight">675g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">1.8</field>
+        <field name="dempsters_order_description">DEMP BREAD 100PCT WW 675G</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">1</field>
+    </record>
+    <record id="product_920945" model="product.template">
+        <field name="name">Dempster's 100% WW Thin Sandwich Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">920945</field>
+        <field name="dempsters_name_fr">Dempster's Pain à sandwich mince 100 % blé entier</field>
+        <field name="dempsters_category">WHEAT SLICED BREADS</field>
+        <field name="dempsters_pack_size">22+2</field>
+        <field name="dempsters_weight">675g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">1.8</field>
+    </record>
+    <record id="product_920947" model="product.template">
+        <field name="name">Dempster's 100% WW Thick Sliced Sandwich Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">920947</field>
+        <field name="dempsters_name_fr">Dempster's Pain à sandwich 100 % tranché épais</field>
+        <field name="dempsters_category">WHEAT SLICED BREADS</field>
+        <field name="dempsters_pack_size">14+2</field>
+        <field name="dempsters_weight">675g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">1.8</field>
+    </record>
+    <record id="product_122569" model="product.template">
+        <field name="name">Villaggio Bread Whole Wheat</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122569</field>
+        <field name="dempsters_name_fr">Villaggio Pain blé entier</field>
+        <field name="dempsters_category">WHEAT SLICED BREADS</field>
+        <field name="dempsters_pack_size">17+2</field>
+        <field name="dempsters_weight">675g</field>
+        <field name="dempsters_tray_count">7</field>
+        <field name="dempsters_unit_cost">2.0</field>
+    </record>
+    <record id="product_950800" model="product.template">
+        <field name="name">Dempster's Protein with Whole Grains Loaf</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">950800</field>
+        <field name="dempsters_name_fr">Dempster's Pain protéiné aux grains entiers</field>
+        <field name="dempsters_category">WHOLE GRAIN BREADS</field>
+        <field name="dempsters_pack_size">14+2</field>
+        <field name="dempsters_weight">600g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">2.2</field>
+        <field name="dempsters_order_description">DEMP NEMS PROTEIN 600G</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">9</field>
+    </record>
+    <record id="product_121986" model="product.template">
+        <field name="name">Dempster's 12 grain Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121986</field>
+        <field name="dempsters_name_fr">Dempster's Pain 12 grains</field>
+        <field name="dempsters_category">WHOLE GRAIN BREADS</field>
+        <field name="dempsters_pack_size">14+2</field>
+        <field name="dempsters_weight">600g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">2.2</field>
+        <field name="dempsters_order_description">DEMP WG BRD 12 GRN 600G</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">5</field>
+    </record>
+    <record id="product_121982" model="product.template">
+        <field name="name">Dempster's Ancient Grains Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121982</field>
+        <field name="dempsters_name_fr">Dempster's Pain aux grains anciens</field>
+        <field name="dempsters_category">WHOLE GRAIN BREADS</field>
+        <field name="dempsters_pack_size">14+2</field>
+        <field name="dempsters_weight">600g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">2.2</field>
+    </record>
+    <record id="product_121984" model="product.template">
+        <field name="name">Dempster's Multigrain Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121984</field>
+        <field name="dempsters_name_fr">Dempster's Pain multigrains</field>
+        <field name="dempsters_category">WHOLE GRAIN BREADS</field>
+        <field name="dempsters_pack_size">14+2</field>
+        <field name="dempsters_weight">600g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">2.2</field>
+        <field name="dempsters_order_description">DEMP WG BRO MG 600G</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">4</field>
+    </record>
+    <record id="product_121934" model="product.template">
+        <field name="name">Dempster'sWhole Grain Honey Oatmeal Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121934</field>
+        <field name="dempsters_name_fr">Dempster's Pain grains entiers miel et avoine</field>
+        <field name="dempsters_category">WHOLE GRAIN BREADS</field>
+        <field name="dempsters_pack_size">14+2</field>
+        <field name="dempsters_weight">600g</field>
+        <field name="dempsters_tray_count">10</field>
+        <field name="dempsters_unit_cost">2.2</field>
+    </record>
+    <record id="product_121794" model="product.template">
+        <field name="name">Generic Large plain light rye bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121794</field>
+        <field name="dempsters_name_fr">Générique Grand pain de seigle clair nature</field>
+        <field name="dempsters_category">RYE BREAD</field>
+        <field name="dempsters_pack_size">25+2</field>
+        <field name="dempsters_weight">900g</field>
+        <field name="dempsters_tray_count">5</field>
+        <field name="dempsters_unit_cost">3.48</field>
+    </record>
+    <record id="product_121792" model="product.template">
+        <field name="name">Generic Large marble rye bread sliced</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121792</field>
+        <field name="dempsters_name_fr">Générique Grand pain de seigle marbré tranché</field>
+        <field name="dempsters_category">RYE BREAD</field>
+        <field name="dempsters_pack_size">25+2</field>
+        <field name="dempsters_weight">900g</field>
+        <field name="dempsters_tray_count">5</field>
+        <field name="dempsters_unit_cost">4.55</field>
+    </record>
+    <record id="product_129705" model="product.template">
+        <field name="name">Stonemill Bakehouse Multigrain Sourdough Rye Bread</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">129705</field>
+        <field name="dempsters_name_fr">Stonemill Bakehouse Pain au levain multigrains et seigle</field>
+        <field name="dempsters_category">SOURDOUGH BREAD</field>
+        <field name="dempsters_pack_size">13+2</field>
+        <field name="dempsters_weight">550g</field>
+        <field name="dempsters_tray_count">8</field>
+        <field name="dempsters_unit_cost">2.75</field>
+        <field name="dempsters_order_description">MULTIGRAIN SOURDOUGH RYE BREAD</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">12</field>
+    </record>
+    <record id="product_121941" model="product.template">
+        <field name="name">Dempster's Bread Malt</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121941</field>
+        <field name="dempsters_name_fr">Dempster's Pain au malt</field>
+        <field name="dempsters_category">SPECIALTY BREAD</field>
+        <field name="dempsters_pack_size">13+2</field>
+        <field name="dempsters_weight">340g</field>
+        <field name="dempsters_tray_count">15</field>
+        <field name="dempsters_unit_cost">2.75</field>
+    </record>
+    <record id="product_950727" model="product.template">
+        <field name="name">Generic Sub Bun White - 8"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">950727</field>
+        <field name="dempsters_name_fr">Générique Pain à sous‑marin blanc – 8"</field>
+        <field name="dempsters_category">SUB BUNS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">510g</field>
+        <field name="dempsters_tray_count">6</field>
+        <field name="dempsters_unit_cost">3.11</field>
+    </record>
+    <record id="product_122020" model="product.template">
+        <field name="name">Dempster's Original Hamburger Buns - 3.5"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122020</field>
+        <field name="dempsters_name_fr">Dempster's Pains à hamburger originaux – 4"</field>
+        <field name="dempsters_category">HAMBURGER BUNS</field>
+        <field name="dempsters_pack_size">8</field>
+        <field name="dempsters_weight">400g</field>
+        <field name="dempsters_tray_count">9</field>
+        <field name="dempsters_unit_cost">2.0</field>
+        <field name="dempsters_order_description">DEMPSTERS HB ORIGINAL 8PK</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">6</field>
+    </record>
+    <record id="product_921818" model="product.template">
+        <field name="name">Generic Plain Hamburger Bun - 3.5"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">921818</field>
+        <field name="dempsters_name_fr">Générique Pain à hamburger nature – 3,5"</field>
+        <field name="dempsters_category">HAMBURGER BUNS</field>
+        <field name="dempsters_pack_size">8</field>
+        <field name="dempsters_weight">368g</field>
+        <field name="dempsters_tray_count">9</field>
+        <field name="dempsters_unit_cost">1.25</field>
+    </record>
+    <record id="product_129594" model="product.template">
+        <field name="name">Dempster's Deluxe Gold Bun - 4"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">129594</field>
+        <field name="dempsters_name_fr">Dempster's Pain doré de luxe – 4"</field>
+        <field name="dempsters_category">HAMBURGER BUNS</field>
+        <field name="dempsters_pack_size">8</field>
+        <field name="dempsters_weight">520g</field>
+        <field name="dempsters_tray_count">6</field>
+        <field name="dempsters_unit_cost">2.0</field>
+    </record>
+    <record id="product_921334" model="product.template">
+        <field name="name">Generic Gold Bun - 4"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">921334</field>
+        <field name="dempsters_name_fr">Générique Pain doré – 4"</field>
+        <field name="dempsters_category">HAMBURGER BUNS</field>
+        <field name="dempsters_pack_size">12</field>
+        <field name="dempsters_weight">780g</field>
+        <field name="dempsters_tray_count">5</field>
+        <field name="dempsters_unit_cost">3.13</field>
+    </record>
+    <record id="product_921340" model="product.template">
+        <field name="name">Generic Glazed Bun - 4"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">921340</field>
+        <field name="dempsters_name_fr">Générique Pain glacé – 4"</field>
+        <field name="dempsters_category">HAMBURGER BUNS</field>
+        <field name="dempsters_pack_size">12</field>
+        <field name="dempsters_weight">720g</field>
+        <field name="dempsters_tray_count">5</field>
+        <field name="dempsters_unit_cost">2.77</field>
+    </record>
+    <record id="product_122574" model="product.template">
+        <field name="name">Villaggio Crustini Buns - 4"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122574</field>
+        <field name="dempsters_name_fr">Villaggio Pains Crustini – 4"</field>
+        <field name="dempsters_category">HAMBURGER BUNS</field>
+        <field name="dempsters_pack_size">8</field>
+        <field name="dempsters_weight">616g</field>
+        <field name="dempsters_tray_count">6</field>
+        <field name="dempsters_unit_cost">2.2</field>
+    </record>
+    <record id="product_122560" model="product.template">
+        <field name="name">Villaggio Toscana Hamburger bun - 4"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122560</field>
+        <field name="dempsters_name_fr">Villaggio Pain à hamburger Toscana – 4"</field>
+        <field name="dempsters_category">HAMBURGER BUNS</field>
+        <field name="dempsters_pack_size">8</field>
+        <field name="dempsters_weight">528g</field>
+        <field name="dempsters_tray_count">6</field>
+        <field name="dempsters_unit_cost">2.2</field>
+    </record>
+    <record id="product_121917" model="product.template">
+        <field name="name">Dempster's Deluxe Hamburger Bun - 4.5"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121917</field>
+        <field name="dempsters_name_fr">Dempster's Pain à hamburger de luxe – 4,5"</field>
+        <field name="dempsters_category">HAMBURGER BUNS</field>
+        <field name="dempsters_pack_size">8</field>
+        <field name="dempsters_weight">616g</field>
+        <field name="dempsters_tray_count">6</field>
+        <field name="dempsters_unit_cost">2.0</field>
+        <field name="dempsters_order_description">DEMP SIG HB WH 8PK</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">3</field>
+    </record>
+    <record id="product_121605" model="product.template">
+        <field name="name">Dempster's Deluxe Hams - Sesame Seeded - 4.5"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121605</field>
+        <field name="dempsters_name_fr">Dempster's Pains de luxe pour jambon – au sésame – 4,5"</field>
+        <field name="dempsters_category">HAMBURGER BUNS</field>
+        <field name="dempsters_pack_size">12</field>
+        <field name="dempsters_weight">616g</field>
+        <field name="dempsters_tray_count">5</field>
+        <field name="dempsters_unit_cost">2.77</field>
+    </record>
+    <record id="product_122021" model="product.template">
+        <field name="name">Dempster's Original Hot Dog Buns - 6"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122021</field>
+        <field name="dempsters_name_fr">Dempster's Pains à hot‑dog originaux – 6"</field>
+        <field name="dempsters_category">HOT DOG BUNS</field>
+        <field name="dempsters_pack_size">8</field>
+        <field name="dempsters_weight">375g</field>
+        <field name="dempsters_tray_count">9</field>
+        <field name="dempsters_unit_cost">2.0</field>
+        <field name="dempsters_order_description">DEMPSTERS HD ORIGINAL 8PK</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">7</field>
+    </record>
+    <record id="product_921105" model="product.template">
+        <field name="name">Dempster's Deluxe Gold Sausage Bun</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">921105</field>
+        <field name="dempsters_name_fr">Dempster's Pain doré de luxe pour saucisse</field>
+        <field name="dempsters_category">HOT DOG BUNS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">426g</field>
+        <field name="dempsters_tray_count">9</field>
+        <field name="dempsters_unit_cost">2.2</field>
+    </record>
+    <record id="product_121912" model="product.template">
+        <field name="name">Dempster's Sigature Sausage Bun - 7"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121912</field>
+        <field name="dempsters_name_fr">Dempster's Pain signature pour saucisse – 7"</field>
+        <field name="dempsters_category">HOT DOG BUNS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">432g</field>
+        <field name="dempsters_tray_count">9</field>
+        <field name="dempsters_unit_cost">2.2</field>
+    </record>
+    <record id="product_122563" model="product.template">
+        <field name="name">Villaggio Toscana Sausage Bun - 7"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122563</field>
+        <field name="dempsters_name_fr">Villaggio Pain Toscana pour saucisse – 7"</field>
+        <field name="dempsters_category">HOT DOG BUNS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">426g</field>
+        <field name="dempsters_tray_count">9</field>
+        <field name="dempsters_unit_cost">2.2</field>
+    </record>
+    <record id="product_122578" model="product.template">
+        <field name="name">Villaggio Sausage Buns - 7"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122578</field>
+        <field name="dempsters_name_fr">Villaggio Pains pour saucisse – 7"</field>
+        <field name="dempsters_category">HOT DOG BUNS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">408g</field>
+        <field name="dempsters_tray_count">9</field>
+        <field name="dempsters_unit_cost">2.2</field>
+    </record>
+    <record id="product_122055" model="product.template">
+        <field name="name">Generic Dinner Roll White - Seasonal</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122055</field>
+        <field name="dempsters_name_fr">Générique Petit pain de table blanc</field>
+        <field name="dempsters_category">DINNER ROLLS</field>
+        <field name="dempsters_pack_size">24</field>
+        <field name="dempsters_weight">912g</field>
+        <field name="dempsters_tray_count">4</field>
+        <field name="dempsters_unit_cost">2.99</field>
+    </record>
+    <record id="product_121789" model="product.template">
+        <field name="name">Generic White Kaiser Bun</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121789</field>
+        <field name="dempsters_name_fr">Générique Pain kaiser blanc</field>
+        <field name="dempsters_category">SPECIALTY ROLLS</field>
+        <field name="dempsters_pack_size">12</field>
+        <field name="dempsters_weight">876g</field>
+        <field name="dempsters_tray_count">4</field>
+        <field name="dempsters_unit_cost">3.75</field>
+    </record>
+    <record id="product_121951" model="product.template">
+        <field name="name">Dempster's Plain Tortilla 7"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121951</field>
+        <field name="dempsters_name_fr">Dempster's Tortilla nature – 7"</field>
+        <field name="dempsters_category">TORTILLAS</field>
+        <field name="dempsters_pack_size">10</field>
+        <field name="dempsters_weight">340g</field>
+        <field name="dempsters_tray_count">18</field>
+        <field name="dempsters_unit_cost">2.0</field>
+    </record>
+    <record id="product_122003" model="product.template">
+        <field name="name">Dempster's Whole Wheat Tortilla - 7"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122003</field>
+        <field name="dempsters_name_fr">Dempster's Tortilla blé entier – 7"</field>
+        <field name="dempsters_category">TORTILLAS</field>
+        <field name="dempsters_pack_size">10</field>
+        <field name="dempsters_weight">340g</field>
+        <field name="dempsters_tray_count">18</field>
+        <field name="dempsters_unit_cost">2.0</field>
+    </record>
+    <record id="product_122009" model="product.template">
+        <field name="name">Dempster's Plain Tortilla - 10"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122009</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">160</field>
+        <field name="dempsters_name_fr">Dempster's Tortilla nature – 10"</field>
+        <field name="dempsters_category">TORTILLAS</field>
+        <field name="dempsters_pack_size">10</field>
+        <field name="dempsters_weight">610g</field>
+        <field name="dempsters_tray_count">12</field>
+        <field name="dempsters_unit_cost">2.49</field>
+    </record>
+    <record id="product_121972" model="product.template">
+        <field name="name">Dempster's Spinach Tortilla - 10"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">121972</field>
+        <field name="dempsters_name_fr">Dempster's Tortilla aux épinards – 10"</field>
+        <field name="dempsters_category">TORTILLAS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">426g</field>
+        <field name="dempsters_tray_count">12</field>
+        <field name="dempsters_unit_cost">2.49</field>
+    </record>
+    <record id="product_122002" model="product.template">
+        <field name="name">Dempster's Whole Wheat Tortilla 10"</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">122002</field>
+        <field name="dempsters_is_regular" eval="True"/>
+        <field name="dempsters_regular_sequence">170</field>
+        <field name="dempsters_name_fr">Dempster's Tortilla blé entier – 10"</field>
+        <field name="dempsters_category">TORTILLAS</field>
+        <field name="dempsters_pack_size">10</field>
+        <field name="dempsters_weight">610g</field>
+        <field name="dempsters_tray_count">12</field>
+        <field name="dempsters_unit_cost">2.49</field>
+    </record>
+    <record id="product_129323" model="product.template">
+        <field name="name">Big Daddy Cookies Chocolate Chunk - I8</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">129323</field>
+        <field name="dempsters_name_fr">Big Daddy Mcx Chocolat - I8</field>
+        <field name="dempsters_category">SWEET GOODS - INDIVIDUAL PACKS</field>
+        <field name="dempsters_pack_size">8</field>
+        <field name="dempsters_weight">800g</field>
+        <field name="dempsters_tray_count">54</field>
+        <field name="dempsters_unit_cost">1.06</field>
+    </record>
+    <record id="product_129325" model="product.template">
+        <field name="name">Big Daddy Cookies Double Chocolate - I8</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">129325</field>
+        <field name="dempsters_name_fr">Big Daddy Biscuits double chocolat - I8</field>
+        <field name="dempsters_category">SWEET GOODS - INDIVIDUAL PACKS</field>
+        <field name="dempsters_pack_size">8</field>
+        <field name="dempsters_weight">800g</field>
+        <field name="dempsters_tray_count">54</field>
+        <field name="dempsters_unit_cost">1.06</field>
+    </record>
+    <record id="product_129222" model="product.template">
+        <field name="name">Hostess Twinkies - I9</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">129222</field>
+        <field name="dempsters_name_fr">Hostess Twinkies Dore - I9</field>
+        <field name="dempsters_category">SWEET GOODS - INDIVIDUAL PACKS</field>
+        <field name="dempsters_pack_size">27</field>
+        <field name="dempsters_weight">1010g</field>
+        <field name="dempsters_tray_count">32</field>
+        <field name="dempsters_unit_cost">1.15</field>
+    </record>
+    <record id="product_129320" model="product.template">
+        <field name="name">Vachon Super Jos Louis - I6</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">129320</field>
+        <field name="dempsters_name_fr">Vachon Super Jos Louis - I6</field>
+        <field name="dempsters_category">SWEET GOODS - INDIVIDUAL PACKS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">480g</field>
+        <field name="dempsters_tray_count">27</field>
+        <field name="dempsters_unit_cost">1.15</field>
+    </record>
+    <record id="product_921012" model="product.template">
+        <field name="name">Hostess Cupcakes Chocolate - F6</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">921012</field>
+        <field name="dempsters_name_fr">Hostess Gâteaux Cupcakes chocolat - F6</field>
+        <field name="dempsters_category">SWEET GOODS - FAMILY PACKS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">206g</field>
+        <field name="dempsters_tray_count">40</field>
+        <field name="dempsters_unit_cost">2.49</field>
+    </record>
+    <record id="product_921016" model="product.template">
+        <field name="name">Hostess Twinkies - F6</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">921016</field>
+        <field name="dempsters_name_fr">Hostess Twinkies - F6</field>
+        <field name="dempsters_category">SWEET GOODS - FAMILY PACKS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">202g</field>
+        <field name="dempsters_tray_count">30</field>
+        <field name="dempsters_unit_cost">2.49</field>
+    </record>
+    <record id="product_129542" model="product.template">
+        <field name="name">Vachon 1/2 Moon Vanilla - F6</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">129542</field>
+        <field name="dempsters_name_fr">Vachon Demi Lune Vanille F6 - F6</field>
+        <field name="dempsters_category">SWEET GOODS - FAMILY PACKS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">282g</field>
+        <field name="dempsters_tray_count">24</field>
+        <field name="dempsters_unit_cost">3.27</field>
+    </record>
+    <record id="product_129281" model="product.template">
+        <field name="name">Vachon Ah Caramel - 12</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">129281</field>
+        <field name="dempsters_name_fr">Vachon Ah Caramel - 12</field>
+        <field name="dempsters_category">SWEET GOODS - FAMILY PACKS</field>
+        <field name="dempsters_pack_size">12</field>
+        <field name="dempsters_weight">336g</field>
+        <field name="dempsters_tray_count">30</field>
+        <field name="dempsters_unit_cost">3.27</field>
+    </record>
+    <record id="product_129275" model="product.template">
+        <field name="name">Vachon Apple Raspberry Passion Flakie - F6</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">129275</field>
+        <field name="dempsters_name_fr">Vachon Passion Flakie POM me Framboise - F6</field>
+        <field name="dempsters_category">SWEET GOODS - FAMILY PACKS</field>
+        <field name="dempsters_pack_size">6</field>
+        <field name="dempsters_weight">305g</field>
+        <field name="dempsters_tray_count">24</field>
+        <field name="dempsters_unit_cost">3.27</field>
+    </record>
+    <record id="product_501412" model="product.template">
+        <field name="name">Vachon Swiss Rolls - F12</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">501412</field>
+        <field name="dempsters_name_fr">Vachon Roulés suisses - F12</field>
+        <field name="dempsters_category">SWEET GOODS - FAMILY PACKS</field>
+        <field name="dempsters_pack_size">12</field>
+        <field name="dempsters_weight">290g</field>
+        <field name="dempsters_tray_count">24</field>
+        <field name="dempsters_unit_cost">3.27</field>
+    </record>
+    <record id="product_921995" model="product.template">
+        <field name="name">Takis Blue Heat 260g</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">921995</field>
+        <field name="dempsters_name_fr">Takis Bleu Brulant 260g</field>
+        <field name="dempsters_category">SAVOURY SNACKS</field>
+        <field name="dempsters_pack_size">14</field>
+        <field name="dempsters_weight">260g</field>
+        <field name="dempsters_tray_count">64</field>
+        <field name="dempsters_unit_cost">3.06</field>
+    </record>
+    <record id="product_950836" model="product.template">
+        <field name="name">Takis Dragon Spicy Sweet Chili 260g</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">950836</field>
+        <field name="dempsters_name_fr">Takis Dragon Chili Piquant 260g</field>
+        <field name="dempsters_category">SAVOURY SNACKS</field>
+        <field name="dempsters_pack_size">14</field>
+        <field name="dempsters_weight">260g</field>
+        <field name="dempsters_tray_count">64</field>
+        <field name="dempsters_unit_cost">3.06</field>
+    </record>
+    <record id="product_950837" model="product.template">
+        <field name="name">Takis Dragon Spicy Chili 80g</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">950837</field>
+        <field name="dempsters_name_fr">Takis Dragon Chili Piquant 80g</field>
+        <field name="dempsters_category">SAVOURY SNACKS</field>
+        <field name="dempsters_pack_size">18</field>
+        <field name="dempsters_weight">80g</field>
+        <field name="dempsters_tray_count">112</field>
+        <field name="dempsters_unit_cost">1.3</field>
+    </record>
+    <record id="product_950838" model="product.template">
+        <field name="name">Takis Fuego 260g</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">950838</field>
+        <field name="dempsters_name_fr">Takis Fuego 260g</field>
+        <field name="dempsters_category">SAVOURY SNACKS</field>
+        <field name="dempsters_pack_size">14</field>
+        <field name="dempsters_weight">260g</field>
+        <field name="dempsters_tray_count">64</field>
+        <field name="dempsters_unit_cost">3.06</field>
+    </record>
+    <record id="product_950839" model="product.template">
+        <field name="name">Takis Fuego 80g</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">950839</field>
+        <field name="dempsters_name_fr">Takis Fuego 80g</field>
+        <field name="dempsters_category">SAVOURY SNACKS</field>
+        <field name="dempsters_pack_size">18</field>
+        <field name="dempsters_weight">80g</field>
+        <field name="dempsters_tray_count">112</field>
+        <field name="dempsters_unit_cost">1.3</field>
+    </record>
+    <record id="product_950840" model="product.template">
+        <field name="name">Takis Xplosion 260g</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">950840</field>
+        <field name="dempsters_name_fr">Takis Xplosion 260G |14</field>
+        <field name="dempsters_category">SAVOURY SNACKS</field>
+        <field name="dempsters_pack_size">14</field>
+        <field name="dempsters_weight">260g</field>
+        <field name="dempsters_tray_count">64</field>
+        <field name="dempsters_unit_cost">3.06</field>
+    </record>
+    <record id="product_921631" model="product.template">
+        <field name="name">Takis Hot Nuts Fuego 90g 12</field>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+        <field name="dempsters_is_product" eval="True"/>
+        <field name="dempsters_item_code">921631</field>
+        <field name="dempsters_name_fr">Takis Hot Nuts Fuego 90g x 12</field>
+        <field name="dempsters_category">SAVOURY SNACKS</field>
+        <field name="dempsters_pack_size">3</field>
+        <field name="dempsters_weight">1109g</field>
+        <field name="dempsters_tray_count">108</field>
+        <field name="dempsters_unit_cost">1.3</field>
+    </record>
+</odoo>

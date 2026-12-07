@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_dempsters_add_items_form" model="ir.ui.view">
+        <field name="name">dempsters.add.items.form</field>
+        <field name="model">dempsters.add.items</field>
+        <field name="arch" type="xml">
+            <form>
+                <p>Tick the other items you want on this order, then press <b>Add to order</b>.
+                   They are added at 0, so type how many you want in the order table.</p>
+                <field name="order_id" invisible="1"/>
+                <field name="available_product_ids" invisible="1"/>
+                <field name="product_ids" nolabel="1" widget="many2many"
+                       options="{'no_create': True}"
+                       domain="[('id', 'in', available_product_ids)]"
+                       context="{'list_view_ref': 'bakery_dempsters_order.view_dempsters_product_pick_list',
+                                 'tree_view_ref': 'bakery_dempsters_order.view_dempsters_product_pick_list',
+                                 'search_view_ref': 'bakery_dempsters_order.view_dempsters_product_pick_search'}">
+                    <list create="false">
+                        <field name="dempsters_item_code" string="Item code"/>
+                        <field name="name" string="Product"/>
+                        <field name="dempsters_category" string="Category"/>
+                    </list>
+                </field>
+                <footer>
+                    <button name="action_add" string="Add to order" type="object" class="btn-primary"/>
+                    <button string="Cancel" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

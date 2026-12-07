@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Sits inside the existing "Bakery Invoices" app, so there is still only
+         one app for the client to open. -->
+    <menuitem id="menu_dempsters_root" name="Dempster's" parent="bakery_invoice_import.menu_bakery_root" sequence="30"/>
+    <menuitem id="menu_dempsters_new_order" name="New Order" parent="menu_dempsters_root"
+              action="action_dempsters_new_order" sequence="10"/>
+    <menuitem id="menu_dempsters_orders" name="Orders" parent="menu_dempsters_root"
+              action="action_dempsters_order" sequence="20"/>
+    <menuitem id="menu_dempsters_bills" name="Bills" parent="menu_dempsters_root"
+              action="action_dempsters_bill" sequence="30"/>
+    <menuitem id="menu_dempsters_config" name="Configuration" parent="menu_dempsters_root" sequence="90"/>
+    <menuitem id="menu_dempsters_products" name="Products" parent="menu_dempsters_config"
+              action="action_dempsters_product" sequence="10"/>
+    <menuitem id="menu_dempsters_import" name="Import Price List" parent="menu_dempsters_config"
+              action="action_dempsters_price_list_import" sequence="20"/>
+</odoo>

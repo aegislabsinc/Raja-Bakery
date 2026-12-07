@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_dempsters_order_user,dempsters.order user,model_dempsters_order,account.group_account_invoice,1,1,1,1
+access_dempsters_order_line_user,dempsters.order.line user,model_dempsters_order_line,account.group_account_invoice,1,1,1,1
+access_dempsters_bill_user,dempsters.bill user,model_dempsters_bill,account.group_account_invoice,1,1,1,1
+access_dempsters_import_user,dempsters.price.list.import user,model_dempsters_price_list_import,account.group_account_invoice,1,1,1,1
+access_dempsters_add_items_user,dempsters.add.items user,model_dempsters_add_items,account.group_account_invoice,1,1,1,1

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_dempsters_bill_list" model="ir.ui.view">
+        <field name="name">dempsters.bill.list</field>
+        <field name="model">dempsters.bill</field>
+        <field name="arch" type="xml">
+            <list editable="top" sample="1">
+                <field name="invoice_number"/>
+                <field name="invoice_date"/>
+                <field name="due_date"/>
+                <field name="order_id"/>
+                <field name="reference"/>
+                <field name="amount" sum="Total"/>
+                <field name="statement_date"/>
+                <field name="paid"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_dempsters_bill_search" model="ir.ui.view">
+        <field name="name">dempsters.bill.search</field>
+        <field name="model">dempsters.bill</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="invoice_number"/>
+                <field name="reference"/>
+                <field name="order_id"/>
+                <filter name="unpaid" string="Unpaid" domain="[('paid', '=', False)]"/>
+                <filter name="paid" string="Paid" domain="[('paid', '=', True)]"/>
+                <group>
+                    <filter name="group_order" string="Order" context="{'group_by': 'order_id'}"/>
+                    <filter name="group_statement" string="Statement" context="{'group_by': 'statement_date'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_dempsters_bill" model="ir.actions.act_window">
+        <field name="name">Bills</field>
+        <field name="res_model">dempsters.bill</field>
+        <field name="view_mode">list</field>
+        <field name="context">{'search_default_unpaid': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No bills yet</p>
+            <p>Enter the invoices listed on Dempster's statement, one per row, and pick which order each one is for. If its Reference Number is the Dempster's order # of one of your orders, the order is filled in for you.</p>
+        </field>
+    </record>
+</odoo>

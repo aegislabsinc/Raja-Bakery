@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Letter, portrait, no company header or footer: the sheet Dempster's
+         receives must look like the one Raja has always sent. -->
+    <record id="paperformat_order" model="report.paperformat">
+        <field name="name">Dempster's order (Letter)</field>
+        <field name="format">Letter</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">20</field>
+        <field name="margin_bottom">15</field>
+        <field name="margin_left">19</field>
+        <field name="margin_right">19</field>
+        <field name="header_spacing">0</field>
+        <field name="dpi">90</field>
+    </record>
+
+    <record id="action_report_order" model="ir.actions.report">
+        <field name="name">Order sheet (PDF)</field>
+        <field name="model">dempsters.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">bakery_dempsters_order.report_order</field>
+        <field name="report_file">bakery_dempsters_order.report_order</field>
+        <field name="print_report_name">'Raja Bakery - %s order' % (object.pickup_day or 'next')</field>
+        <field name="paperformat_id" ref="paperformat_order"/>
+        <field name="binding_model_id" ref="model_dempsters_order"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_order">
+        <t t-call="web.basic_layout">
+            <t t-foreach="docs" t-as="o">
+                <div class="page" style="font-family: Helvetica, Arial, sans-serif; color: #000;">
+                    <h2 style="text-align: center; font-weight: bold; margin: 0 0 6px 0; font-size: 25px;">Order</h2>
+                    <p style="text-align: center; margin: 0 0 30px 0; font-size: 13px;">Product list and quantities</p>
+                    <table style="width: 100%; border-collapse: collapse; border: 1px solid #d9d9d9; font-size: 12px;">
+                        <thead>
+                            <tr style="background-color: #e6e6e6;">
+                                <th style="border: 1px solid #d9d9d9; padding: 20px 12px; text-align: left; font-weight: bold; text-transform: uppercase; width: 21%;">Item code</th>
+                                <th style="border: 1px solid #d9d9d9; padding: 20px 12px; text-align: left; font-weight: bold; text-transform: uppercase;">Product description</th>
+                                <th style="border: 1px solid #d9d9d9; padding: 20px 12px; text-align: center; font-weight: bold; text-transform: uppercase; width: 18%;">Quantity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <t t-set="printed" t-value="o.line_ids.filtered(lambda l: l.quantity &gt; 0).sorted(lambda l: (l.sequence, l.id))"/>
+                            <t t-foreach="printed" t-as="line">
+                                <tr t-attf-style="background-color: #{'#f9f9f9' if line_index % 2 else '#ffffff'};">
+                                    <td style="border: 1px solid #d9d9d9; padding: 17px 12px;"><t t-out="line.item_code"/></td>
+                                    <td style="border: 1px solid #d9d9d9; padding: 17px 12px;"><t t-out="line.description"/></td>
+                                    <td style="border: 1px solid #d9d9d9; padding: 17px 12px; text-align: center;"><t t-out="'{:,}'.format(line.quantity)"/></td>
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>
